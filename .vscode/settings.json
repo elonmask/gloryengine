@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "camera.h": "c",
+        "raymath.h": "c",
+        "rlgl.h": "c",
+        "raylib.h": "c",
+        "object.h": "c",
+        "static_mesh.h": "c",
+        "tinyfiledialogs.h": "c",
+        "raygui.h": "c",
+        "directional_light.h": "c"
+    }
+}
